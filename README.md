@@ -52,15 +52,6 @@ Goal: Become a High-Level Software Engineer
 
 ---
 
-## 📊 GitHub Power Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000000" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000" height="180"/>
-</p>
-
----
-
 ## 🔥 Streak Engine
 
 <p align="center">
@@ -80,13 +71,13 @@ Goal: Become a High-Level Software Engineer
 ## 🌐 Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/yourprofile">
-    <img src="https://img.shields.io/badge/LinkedIn-00F7FF?style=for-the-badge&logo=linkedin&logoColor=black"/>
+  <a href="www.linkedin.com/in/aman-sharma-58a3b4269">
+    <img src="https://img.shields.io/badge/LinkedIn-00F7FF?style=for-the-badge&logo= linkedin&logoColor=black"/>
   </a>
-  <a href="mailto:your_email@gmail.com">
+  <a href="mailto:amansharma15012005@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-00F7FF?style=for-the-badge&logo=gmail&logoColor=black"/>
   </a>
-  <a href="https://github.com/yourusername">
+  <a href="https://github.com/Aman113114-droid">
     <img src="https://img.shields.io/badge/GitHub-00F7FF?style=for-the-badge&logo=github&logoColor=black"/>
   </a>
 </p>
