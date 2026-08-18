@@ -54,10 +54,14 @@ Goal: Become a High-Level Software Engineer
 
 ## 🔥 Streak Engine
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yourusername&theme=tokyonight&hide_border=true&background=000000" />
-</p>
+## 🔥 GitHub Streak
 
+<p align="center">
+  <img 
+    src="https://streak-stats.demolab.com?user=Aman113114-droid&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" 
+    alt="GitHub Streak"
+  />
+</p>
 ---
 
 ## 🐍 Contribution Snake
