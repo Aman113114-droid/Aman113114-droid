@@ -71,7 +71,7 @@ Goal: Become a High-Level Software Engineer
 ## 🌐 Connect
 
 <p align="center">
-  <a href="www.linkedin.com/in/aman-sharma-58a3b4269">
+  <a href="www.linkedin.com/aman-sharma-58a3b4269">
     <img src="https://img.shields.io/badge/LinkedIn-00F7FF?style=for-the-badge&logo= linkedin&logoColor=black"/>
   </a>
   <a href="mailto:amansharma15012005@gmail.com">
