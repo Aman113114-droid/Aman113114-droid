@@ -58,8 +58,8 @@ Goal: Become a High-Level Software Engineer
 
 <p align="center">
   <img 
-    src="https://streak-stats.demolab.com?user=Aman113114-droid&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" 
-    alt="GitHub Streak"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Aman113114-droid&bg_color=0D1117&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&hide_border=true"
+    alt="Contribution Activity Graph"
   />
 </p>
 ---
